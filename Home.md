@@ -17,8 +17,8 @@ Hopline already connects friends through LAN, Tailscale, UPnP port mapping, dire
 | Requirement | Details |
 |---|---|
 | **Hopline** | `1.1.0` or newer (`>=1.1.0 <2`, transport API v1) |
-| **Loaders & Minecraft** | **Fabric** (`fabricloader >=0.15.0`, Minecraft `>=1.20`) or **NeoForge** (Minecraft `>=1.21`). One `.jar` per loader covers every supported Minecraft version of that loader. |
-| **Kotlin runtime** | **Fabric:** Fabric Language Kotlin (plus Fabric API, which Hopline requires). **NeoForge:** Kotlin for Forge `>=5`. |
+| **Loaders & Minecraft** | **Fabric** (`fabricloader >=0.15.0`, Minecraft `>=1.20`) **NeoForge** (Minecraft `>=1.21`) or **Forge** (Minecraft 1.20.1, since 1.0.1). One `.jar` per loader covers every supported Minecraft version of that loader. |
+| **Kotlin runtime** | **Fabric:** Fabric Language Kotlin (plus Fabric API, which Hopline requires). **NeoForge:** Kotlin for Forge `>=5`. **Forge 1.20.1:** Kotlin for Forge 4. |
 | **Java** | 64-bit Java 17 or newer (`>=17` in mod metadata; 64-bit JVM is required to load the Steam client library). |
 | **Steam** | Steam installed, **running, and signed in** on the host and on each guest who wants to connect through Steam, each on their own Steam account (accounts do not need to be Steam friends). |
 | **Operating system** | Library lookup supports Windows, Linux (native Steam; Flatpak may not work), and macOS. Tested on Windows so far. |

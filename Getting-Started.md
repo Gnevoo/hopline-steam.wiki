@@ -4,10 +4,11 @@ Hopline Steam is a client-side add-on installed alongside Hopline on both the ho
 
 ## 1. Install on host and guests
 
-1. Make sure **Hopline 1.1.0 or newer** (and its dependencies: Fabric API + Fabric Language Kotlin on Fabric, or Kotlin for Forge on NeoForge) is installed.
+1. Make sure **Hopline 1.1.0 or newer** (and its dependencies: Fabric API + Fabric Language Kotlin on Fabric, or Kotlin for Forge on NeoForge and Forge) is installed. Forge 1.20.1 needs Hopline 1.1.1 or newer.
 2. Download the jar matching your loader:
-   - **Fabric:** `hopline-steam-1.0.0-fabric.jar` (Minecraft `>=1.20`, Fabric Loader `>=0.15.0`, Java 17+)
-   - **NeoForge:** `hopline-steam-1.0.0-neoforge.jar` (Minecraft `>=1.21`, Kotlin for Forge `>=5`)
+   - **Fabric:** `hopline-steam-1.0.1-fabric.jar` (Minecraft `>=1.20`, Fabric Loader `>=0.15.0`, Java 17+)
+   - **NeoForge:** `hopline-steam-1.0.1-neoforge.jar` (Minecraft `>=1.21`, Kotlin for Forge `>=5`)
+   - **Forge:** `hopline-steam-1.0.1-forge.jar` (Minecraft 1.20.1, Kotlin for Forge 4)
    There is one jar per loader for all supported Minecraft versions.
 3. Put the jar in your Minecraft `mods` folder.
 4. Make sure **Steam** is installed, running, and signed in to each player's own account on the host and on every guest who wants to connect via Steam. Players do not need to be Steam friends.

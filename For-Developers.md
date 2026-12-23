@@ -41,8 +41,9 @@ Override the Hopline version if needed:
 
 Outputs are written to:
 
-- `build/libs/hopline-steam-1.0.0-fabric.jar`
-- `build/libs/hopline-steam-1.0.0-neoforge.jar`
+- `build/libs/hopline-steam-<version>-fabric.jar`
+- `build/libs/hopline-steam-<version>-neoforge.jar`
+- `build/libs/hopline-steam-<version>-forge.jar`
 
 ## JNA `steamclient` layer (`dev.hopline.steam.jna`)
 
